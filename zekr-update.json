@@ -1,6 +1,6 @@
 {
-  "versionCode": 1,
-  "versionName": "0.1.0",
-  "apkUrl": "https://raw.githubusercontent.com/islamatefsec-ux/zekr-releases/main/zekr-0.1.0-b1.apk",
-  "notes": "أول نسخة من «ذكر»: المصحف كامل (١١٤ سورة، ٦٢٣٦ آية بالرسم العثماني) + متابعة القراءة + سبحة. المواقيت والقبلة والأذكار في المراحل الجاية."
+  "versionCode": 5,
+  "versionName": "1.0.0",
+  "apkUrl": "https://raw.githubusercontent.com/islamatefsec-ux/zekr-releases/main/zekr-1.0.0.apk",
+  "notes": "النسخة النهائية من «ذكر» بالهوية الجديدة (أزرق ليلي وذهبي): مصحف كامل نص وصوت بثلاثة قراء، مواقيت الصلاة حسب موقعك، القبلة، أذكار الصباح والمساء، وسبحة."
 }
