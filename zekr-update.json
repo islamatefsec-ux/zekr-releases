@@ -1,6 +1,6 @@
 {
- "versionCode": 16,
- "versionName": "1.5.2",
- "apkUrl": "https://raw.githubusercontent.com/islamatefsec-ux/zekr-releases/main/zekr-1.5.2.apk",
- "notes": "بناء 1.5.2 — مراجعة شاملة: فتح التطبيق أسرع (تحميل المصحف بقى في الخلفية)، الأرقام والإصدارات بقت عربية في كل الشاشات، عدّاد الأذكار بقى عربي بعد كل ضغطة، ونصوص «عن التطبيق» بقت عربية بالكامل."
+ "versionCode": 17,
+ "versionName": "1.5.3",
+ "apkUrl": "https://raw.githubusercontent.com/islamatefsec-ux/zekr-releases/main/zekr-1.5.3.apk",
+ "notes": "بناء 1.5.3 — التلاوة والأذان بقوا بياخدوا خصائص صوت مخصّصة (مش بيتخانقوا مع مشغّل تاني)، وسطر الموقع في شاشة المواقيت بقى عربي وبينبّه لو المواقيت محسوبة على القاهرة، مع ضغطة واحدة لتفعيل الموقع."
 }
