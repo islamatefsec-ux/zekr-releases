@@ -1,6 +1,6 @@
 {
- "versionCode": 19,
- "versionName": "1.5.5",
- "apkUrl": "https://raw.githubusercontent.com/islamatefsec-ux/zekr-releases/main/zekr-1.5.5.apk",
- "notes": "بناء 1.5.5 — دفعة واحدة: التلاوة بتكمل والشاشة مقفولة (إشعار فيه زر إيقاف)، خيار «تنبيه قبل الأذان بدقيقتين» في الإعدادات، تحميل السور ٣ متوازي على الواي فاي و٢ على الداتا، وخصائص صوت مخصّصة للتلاوة والأذان."
+ "versionCode": 20,
+ "versionName": "1.5.6",
+ "apkUrl": "https://raw.githubusercontent.com/islamatefsec-ux/zekr-releases/main/zekr-1.5.6.apk",
+ "notes": "بناء 1.5.6 — التلاوة بقت تحترم الصوت: بتقف لما تيجي مكالمة أو تطبيق تاني ياخد الصوت وترجع تكمل بعده، وبتقف لو سلك السماعة اتشال أو البلوتوث فصل، وإشعار التلاوة بقى فيه «إيقاف مؤقت / تشغيل»."
 }
