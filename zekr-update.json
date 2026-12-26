@@ -1,6 +1,6 @@
 {
- "versionCode": 17,
- "versionName": "1.5.3",
- "apkUrl": "https://raw.githubusercontent.com/islamatefsec-ux/zekr-releases/main/zekr-1.5.3.apk",
- "notes": "بناء 1.5.3 — التلاوة والأذان بقوا بياخدوا خصائص صوت مخصّصة (مش بيتخانقوا مع مشغّل تاني)، وسطر الموقع في شاشة المواقيت بقى عربي وبينبّه لو المواقيت محسوبة على القاهرة، مع ضغطة واحدة لتفعيل الموقع."
+ "versionCode": 18,
+ "versionName": "1.5.4",
+ "apkUrl": "https://raw.githubusercontent.com/islamatefsec-ux/zekr-releases/main/zekr-1.5.4.apk",
+ "notes": "بناء 1.5.4 — التلاوة بتكمل والشاشة مقفولة والتطبيق في الخلفية (خدمة تشغيل بإشعار فيه زر إيقاف، وبتقف لوحدها لما السورة تخلص). وتحميل السور للأوفلاين بقى ٣ تحميلات مع بعض على الواي فاي و٢ على داتا الموبايل."
 }
