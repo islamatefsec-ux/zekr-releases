@@ -1,6 +1,6 @@
 {
- "versionCode": 20,
- "versionName": "1.5.6",
- "apkUrl": "https://raw.githubusercontent.com/islamatefsec-ux/zekr-releases/main/zekr-1.5.6.apk",
- "notes": "بناء 1.5.6 — التلاوة بقت تحترم الصوت: بتقف لما تيجي مكالمة أو تطبيق تاني ياخد الصوت وترجع تكمل بعده، وبتقف لو سلك السماعة اتشال أو البلوتوث فصل، وإشعار التلاوة بقى فيه «إيقاف مؤقت / تشغيل»."
+ "versionCode": 21,
+ "versionName": "1.5.7",
+ "apkUrl": "https://raw.githubusercontent.com/islamatefsec-ux/zekr-releases/main/zekr-1.5.7.apk",
+ "notes": "بناء 1.5.7 — المصحف بينزّل على الآية اللي بتتقرا لوحده، و«متابعة القراءة» بيفتح على آخر آية وقفت عندها، وإشعار التلاوة بقى «آية X من Y»، ومؤقت نوم (١٥/٣٠/٦٠ دقيقة)، وإعداد «تشغيل متواصل» يكمل على السورة اللي بعدها."
 }
